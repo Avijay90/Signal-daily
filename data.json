@@ -108,7 +108,7 @@
       "name": "Nikkei 225",
       "symbol": "^N225",
       "value": "59,944.73",
-      "change": -1.13,
+      "change": -2.7,
       "series": [
         62188.63,
         61077.9,
@@ -130,7 +130,8 @@
         60070.75,
         60355.85,
         60632.73,
-        61609.9
+        61609.9,
+        59944.73
       ],
       "dates": [
         "2026-11-04",
@@ -153,13 +154,14 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-04"
       ]
     },
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "value": "10,976.26",
+      "value": "10,976.30",
       "change": 0.46,
       "series": [
         10782.7,
@@ -183,7 +185,7 @@
         10785.4,
         10924.1,
         10926.5,
-        10976.26
+        10976.3
       ],
       "dates": [
         "2026-11-05",
@@ -827,22 +829,6 @@
   ],
   "ai": [
     {
-      "title": "Nvidia CEO Jensen Huang\u2019s hearing in a word: Yikes",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "tags": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "tags": []
-    },
-    {
       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
       "summary": "",
       "source": "TechCrunch",
@@ -923,102 +909,108 @@
       "tags": [
         "Nvidia"
       ]
+    },
+    {
+      "title": "The most important indicator in AI hasn\u2019t turned red yet",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "tags": []
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "tags": []
     }
   ],
   "markets": [
     {
-      "title": "Trump praises \u2018great relationship\u2019 with Putin after meeting, as Ukraine war takes center stage",
+      "title": "What in the World",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/19/trump-xi-putin-china-apec-.html",
-      "tags": [
-        "Funding"
-      ]
-    },
-    {
-      "title": "U.S.-China trade, Taiwan and tech tensions remain unresolved as Trump returns from Asia",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/20/apec-summit-trump-xi-china-trade-taiwan.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "The bull market has a new problem. The 'smart money' is selling",
+      "title": "Warren Buffett: Not your average billionaire",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/20/equity-issuance-bull-market-problem.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "Warsh wants Fed officials to talk less. Instead, they\u2019re talking more",
+      "title": "The Briefing Room",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-      "tags": [
-        "Rates & Fed"
-      ]
-    },
-    {
-      "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "How China is using summits to expand its global influence",
+      "title": "How much \u00a3\u00a3 on a Secret Santa present?",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/21/china-xi-trump-putin-global-diplomacy-shenzhen.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
+      "title": "Race to find new home for town centre post office",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/22/foundation-future-industries-health-benefits-payroll-base-group.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/videos/cwkgrjrmvyzmo?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "\u2018This establishes a bottom\u2019: Jensen Huang\u2019s return seen as likely to stop market sell-off, for now",
+      "title": "Why Gen Z are planning for life without a state pension",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo-market-rally.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c8e2yp1gg37o?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation",
+      "title": "Why the UK is dithering over what to do about e-scooters",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/23/john-williams-fed-inflation-rate-hikes.html",
-      "tags": [
-        "Rates & Fed"
-      ]
-    },
-    {
-      "title": "Utah drops criminal charges against Kalshi founders after company suspended operations in state",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/24/utah-drops-charges-against-kalshi-after-it-halted-operations-in-state.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cn4nvn9w00no?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "Kalshi daily volume of \u2018perps\u2019 trading begins to top its prediction markets",
+      "title": "Aviation faces hotter, stormier skies \u2013 and passengers might have to accept more disruption",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/24/kalshi-perps-volume-prediction-markets.html",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm274p8m88lo?at_medium=RSS&at_campaign=rss",
       "tags": []
     },
     {
-      "title": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips",
+      "title": "Europe's car makers are in crisis. Will the threat of war rescue them?",
       "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "tags": [
-        "Nvidia"
-      ]
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss",
+      "tags": []
+    },
+    {
+      "title": "My hometown shows that high streets have to change or die",
+      "summary": "",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/crd689de186jo?at_medium=RSS&at_campaign=rss",
+      "tags": []
+    },
+    {
+      "title": "Licence fee decision will be made with cost of living in mind, PM says",
+      "summary": "",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+      "tags": []
+    },
+    {
+      "title": "Who are the winners and losers from the Scottish Budget?",
+      "summary": "",
+      "source": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+      "tags": []
     }
   ],
-  "updated": "04 Dec 2026, 23:11 UTC",
-  "updated_iso": "2026-12-04T23:11:54.656030+00:00"
+  "updated": "05 Dec 2026, 04:19 UTC",
+  "updated_iso": "2026-12-05T04:19:33.687671+00:00"
 }
