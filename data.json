@@ -829,13 +829,6 @@
   ],
   "ai": [
     {
-      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
-      "tags": []
-    },
-    {
       "title": "Dew\u2019s new web browser is an Arc alternative with AI agents",
       "summary": "",
       "source": "TechCrunch",
@@ -924,6 +917,15 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "tags": []
+    },
+    {
+      "title": "Jensen Huang\u2019s testimony has made Nvidia\u2019s mess a lot bigger",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "tags": [
+        "Nvidia"
+      ]
     }
   ],
   "markets": [
@@ -1020,6 +1022,6 @@
       ]
     }
   ],
-  "updated": "06 Dec 2026, 10:51 UTC",
-  "updated_iso": "2026-12-06T10:51:48.791290+00:00"
+  "updated": "06 Dec 2026, 18:57 UTC",
+  "updated_iso": "2026-12-06T18:57:27.215207+00:00"
 }
