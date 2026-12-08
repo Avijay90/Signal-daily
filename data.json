@@ -103,8 +103,8 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "value": "59,623.36",
-      "change": -3.22,
+      "value": "60,012.33",
+      "change": 0.65,
       "series": [
         58775.5,
         60459.58,
@@ -124,7 +124,9 @@
         60355.85,
         60632.73,
         61609.9,
-        59944.73
+        59944.73,
+        59623.36,
+        60012.33
       ],
       "dates": [
         "2026-11-09",
@@ -145,7 +147,9 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08"
       ]
     },
     {
@@ -174,7 +178,7 @@
         10924.1,
         10926.5,
         10976.3,
-        10976.93
+        10976.9
       ],
       "dates": [
         "2026-11-09",
@@ -793,16 +797,6 @@
   ],
   "ai": [
     {
-      "title": "Nvidia CEO Jensen Huang\u2019s credibility takes a beating in the Senate",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "tags": [
-        "Nvidia",
-        "Regulation"
-      ]
-    },
-    {
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "summary": "",
       "source": "TechCrunch",
@@ -894,6 +888,15 @@
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "tags": [
         "Nvidia"
+      ]
+    },
+    {
+      "title": "\u2018SNL\u2019 lampoons the \u2018bipartisan whoop-ass\u2019 of Jensen Huang\u2019s Senate hearing",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "tags": [
+        "Regulation"
       ]
     }
   ],
@@ -992,6 +995,6 @@
       "tags": []
     }
   ],
-  "updated": "07 Dec 2026, 22:50 UTC",
-  "updated_iso": "2026-12-07T22:50:44.133983+00:00"
+  "updated": "08 Dec 2026, 07:57 UTC",
+  "updated_iso": "2026-12-08T07:57:29.345336+00:00"
 }
