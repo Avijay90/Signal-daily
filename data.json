@@ -107,12 +107,9 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "value": "57,564.61",
-      "change": -3.76,
+      "value": "58,771.46",
+      "change": 2.1,
       "series": [
-        61248.59,
-        60819.36,
-        61142.35,
         59662.02,
         58860.43,
         59024.28,
@@ -131,12 +128,10 @@
         60012.33,
         59354.99,
         59814.04,
-        57564.61
+        57564.61,
+        58771.46
       ],
       "dates": [
-        "2026-11-11",
-        "2026-11-12",
-        "2026-11-13",
         "2026-11-16",
         "2026-11-17",
         "2026-11-18",
@@ -155,7 +150,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ]
     },
     {
@@ -829,41 +825,6 @@
   ],
   "ai": [
     {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "tags": [
-        "Nvidia"
-      ]
-    },
-    {
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "tags": []
-    },
-    {
-      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "tags": [
-        "Funding"
-      ]
-    },
-    {
-      "title": "Nscale\u2019s Anthropic data center on hold as Nvidia\u2019s austerity bites",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "tags": [
-        "Anthropic",
-        "Nvidia"
-      ]
-    },
-    {
       "title": "Sunflower\u2019s AI email app is designed to make your inbox a calmer place",
       "summary": "",
       "source": "TechCrunch",
@@ -927,6 +888,38 @@
       "summary": "",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "tags": []
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "tags": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "tags": []
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "tags": [
+        "Funding"
+      ]
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
       "tags": []
     }
   ],
@@ -1027,6 +1020,6 @@
       ]
     }
   ],
-  "updated": "13 Dec 2026, 10:16 UTC",
-  "updated_iso": "2026-12-13T10:16:40.617963+00:00"
+  "updated": "14 Dec 2026, 02:03 UTC",
+  "updated_iso": "2026-12-14T02:03:48.384841+00:00"
 }
