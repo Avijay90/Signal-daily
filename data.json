@@ -3,10 +3,9 @@
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "value": "7,293.36",
-      "change": 1.34,
+      "value": "7,301.33",
+      "change": 1.46,
       "series": [
-        7323.63,
         7175.83,
         6910.39,
         7237.17,
@@ -27,10 +26,9 @@
         6893.46,
         6974.08,
         7196.6,
-        7293.36
+        7301.33
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -57,10 +55,9 @@
     {
       "name": "Nasdaq",
       "symbol": "^IXIC",
-      "value": "24,726.62",
-      "change": 1.25,
+      "value": "24,888.18",
+      "change": 1.92,
       "series": [
-        24429.88,
         23879.2,
         22617.73,
         24089.56,
@@ -81,10 +78,9 @@
         23106.43,
         23448.5,
         24420.18,
-        24726.62
+        24888.18
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -163,8 +159,8 @@
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "value": "10,706.98",
-      "change": 1.04,
+      "value": "10,684.84",
+      "change": 0.84,
       "series": [
         10452.7,
         10346.3,
@@ -187,7 +183,7 @@
         10604.9,
         10496.6,
         10596.3,
-        10706.98
+        10684.84
       ],
       "dates": [
         "2026-11-19",
@@ -218,10 +214,9 @@
   "stocks": [
     {
       "symbol": "PLTR",
-      "price": 205.25,
-      "change": 5.36,
+      "price": 204.26,
+      "change": 4.86,
       "series": [
-        156.67,
         153.68,
         143.49,
         159.36,
@@ -242,10 +237,9 @@
         177.96,
         182.96,
         194.8,
-        205.25
+        204.26
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -271,10 +265,9 @@
     },
     {
       "symbol": "TSLA",
-      "price": 390.66,
-      "change": 3.89,
+      "price": 393.33,
+      "change": 4.6,
       "series": [
-        383.72,
         374.41,
         345.82,
         385.46,
@@ -295,63 +288,9 @@
         366.18,
         363.56,
         376.03,
-        390.66
+        393.33
       ],
       "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ]
-    },
-    {
-      "symbol": "AAPL",
-      "price": 337.85,
-      "change": 2.77,
-      "series": [
-        352.45,
-        349.21,
-        342.56,
-        349.08,
-        354.07,
-        355.58,
-        358.54,
-        354.0,
-        351.19,
-        350.95,
-        346.85,
-        345.87,
-        349.46,
-        354.05,
-        352.27,
-        341.43,
-        338.65,
-        332.67,
-        327.68,
-        326.57,
-        328.73,
-        337.85
-      ],
-      "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -377,10 +316,9 @@
     },
     {
       "symbol": "MSFT",
-      "price": 449.78,
-      "change": 2.41,
+      "price": 452.15,
+      "change": 2.95,
       "series": [
-        508.29,
         498.3,
         484.52,
         492.5,
@@ -401,10 +339,9 @@
         422.28,
         422.29,
         439.2,
-        449.78
+        452.15
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -429,247 +366,33 @@
       ]
     },
     {
-      "symbol": "AMZN",
-      "price": 265.66,
-      "change": 2.4,
+      "symbol": "AAPL",
+      "price": 337.76,
+      "change": 2.75,
       "series": [
-        267.74,
-        257.37,
-        246.82,
-        255.39,
-        252.29,
-        244.43,
-        254.12,
-        258.74,
-        262.48,
-        262.47,
-        258.78,
-        254.52,
-        255.26,
-        259.43,
-        257.55,
-        249.89,
-        252.39,
-        253.28,
-        250.87,
-        250.29,
-        259.43,
-        265.66
-      ],
-      "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ]
-    },
-    {
-      "symbol": "META",
-      "price": 711.77,
-      "change": 1.13,
-      "series": [
-        616.38,
-        596.22,
-        560.84,
-        597.6,
-        589.82,
-        609.89,
-        628.96,
-        633.47,
-        647.97,
-        646.3,
-        627.51,
-        625.7,
-        650.6,
-        660.62,
-        651.17,
-        649.34,
-        687.34,
-        659.14,
-        657.72,
-        677.91,
-        703.8,
-        711.77
-      ],
-      "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ]
-    },
-    {
-      "symbol": "GOOGL",
-      "price": 281.56,
-      "change": 0.59,
-      "series": [
-        282.44,
-        272.66,
-        265.29,
-        282.1,
-        279.05,
-        273.1,
-        274.96,
-        295.16,
-        299.98,
-        291.63,
-        291.71,
-        285.39,
-        287.75,
-        284.55,
-        282.54,
-        271.98,
-        268.85,
-        266.59,
-        262.57,
-        266.0,
-        279.92,
-        281.56
-      ],
-      "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ]
-    },
-    {
-      "symbol": "ORCL",
-      "price": 120.33,
-      "change": 0.27,
-      "series": [
-        113.89,
-        110.57,
-        101.19,
-        113.68,
-        109.5,
-        103.88,
-        107.13,
-        110.44,
-        109.23,
-        107.19,
-        107.69,
-        97.52,
-        94.8,
-        97.18,
-        99.35,
-        96.76,
-        97.18,
-        98.6,
-        108.32,
-        112.42,
-        120.01,
-        120.33
-      ],
-      "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16",
-        "2026-12-17",
-        "2026-12-18"
-      ]
-    },
-    {
-      "symbol": "AVGO",
-      "price": 388.7,
-      "change": -0.09,
-      "series": [
+        349.21,
+        342.56,
+        349.08,
+        354.07,
+        355.58,
+        358.54,
+        354.0,
+        351.19,
+        350.95,
+        346.85,
+        345.87,
+        349.46,
         354.05,
-        346.65,
-        304.41,
-        313.55,
-        301.08,
-        300.86,
-        312.34,
-        324.3,
-        341.86,
-        340.36,
-        344.08,
-        317.18,
-        310.22,
-        312.04,
-        316.37,
-        322.66,
-        350.8,
-        348.12,
-        349.95,
-        360.68,
-        389.05,
-        388.7
+        352.27,
+        341.43,
+        338.65,
+        332.67,
+        327.68,
+        326.57,
+        328.73,
+        337.76
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -695,10 +418,9 @@
     },
     {
       "symbol": "NVDA",
-      "price": 137.47,
-      "change": -0.22,
+      "price": 141.22,
+      "change": 2.5,
       "series": [
-        150.96,
         145.98,
         125.53,
         165.05,
@@ -719,10 +441,111 @@
         119.22,
         123.28,
         137.77,
-        137.47
+        141.22
       ],
       "dates": [
-        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    {
+      "symbol": "AMZN",
+      "price": 264.38,
+      "change": 1.91,
+      "series": [
+        257.37,
+        246.82,
+        255.39,
+        252.29,
+        244.43,
+        254.12,
+        258.74,
+        262.48,
+        262.47,
+        258.78,
+        254.52,
+        255.26,
+        259.43,
+        257.55,
+        249.89,
+        252.39,
+        253.28,
+        250.87,
+        250.29,
+        259.43,
+        264.38
+      ],
+      "dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    {
+      "symbol": "META",
+      "price": 712.46,
+      "change": 1.23,
+      "series": [
+        596.22,
+        560.84,
+        597.6,
+        589.82,
+        609.89,
+        628.96,
+        633.47,
+        647.97,
+        646.3,
+        627.51,
+        625.7,
+        650.6,
+        660.62,
+        651.17,
+        649.34,
+        687.34,
+        659.14,
+        657.72,
+        677.91,
+        703.8,
+        712.46
+      ],
+      "dates": [
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -748,10 +571,9 @@
     },
     {
       "symbol": "AMD",
-      "price": 503.01,
-      "change": -0.82,
+      "price": 512.84,
+      "change": 1.12,
       "series": [
-        530.14,
         489.19,
         424.39,
         453.46,
@@ -772,10 +594,162 @@
         415.79,
         454.45,
         507.18,
-        503.02
+        512.84
       ],
       "dates": [
-        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    {
+      "symbol": "GOOGL",
+      "price": 282.49,
+      "change": 0.92,
+      "series": [
+        272.66,
+        265.29,
+        282.1,
+        279.05,
+        273.1,
+        274.96,
+        295.16,
+        299.98,
+        291.63,
+        291.71,
+        285.39,
+        287.75,
+        284.55,
+        282.54,
+        271.98,
+        268.85,
+        266.59,
+        262.57,
+        266.0,
+        279.92,
+        282.49
+      ],
+      "dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    {
+      "symbol": "AVGO",
+      "price": 391.05,
+      "change": 0.51,
+      "series": [
+        346.65,
+        304.41,
+        313.55,
+        301.08,
+        300.86,
+        312.34,
+        324.3,
+        341.86,
+        340.36,
+        344.08,
+        317.18,
+        310.22,
+        312.04,
+        316.37,
+        322.66,
+        350.8,
+        348.12,
+        349.95,
+        360.68,
+        389.05,
+        391.05
+      ],
+      "dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ]
+    },
+    {
+      "symbol": "ORCL",
+      "price": 120.46,
+      "change": 0.37,
+      "series": [
+        110.57,
+        101.19,
+        113.68,
+        109.5,
+        103.88,
+        107.13,
+        110.44,
+        109.23,
+        107.19,
+        107.69,
+        97.52,
+        94.8,
+        97.18,
+        99.35,
+        96.76,
+        97.18,
+        98.6,
+        108.32,
+        112.42,
+        120.01,
+        120.46
+      ],
+      "dates": [
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -801,10 +775,9 @@
     },
     {
       "symbol": "TSM",
-      "price": 353.6,
-      "change": -0.97,
+      "price": 355.06,
+      "change": -0.56,
       "series": [
-        362.62,
         352.09,
         318.71,
         363.6,
@@ -825,10 +798,9 @@
         317.41,
         333.4,
         357.07,
-        353.6
+        355.06
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -854,34 +826,6 @@
     }
   ],
   "ai": [
-    {
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "tags": [
-        "Google"
-      ]
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "tags": [
-        "OpenAI",
-        "Anthropic"
-      ]
-    },
-    {
-      "title": "Meta\u2019s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "tags": [
-        "Meta"
-      ]
-    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "summary": "",
@@ -945,98 +889,39 @@
       "tags": []
     },
     {
-      "title": "Mistral takes aim at China\u2019s open AI dominance with two new models",
+      "title": "Mistral takes aim at China\u2019s open AI dominance with 2 new models",
       "summary": "",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "tags": []
+    },
+    {
+      "title": "Small pipes could be a big business \u2014 if Autofac can automate it",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "tags": []
+    },
+    {
+      "title": "Lutnick says he will require tech to \u2018brick\u2019 chips and GPUs smuggled into China",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "tags": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "tags": [
+        "Nvidia"
+      ]
     }
   ],
   "markets": [
-    {
-      "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "Micron\u2019s days of blowout earnings forecasts may be in the past",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
-      "tags": [
-        "Earnings"
-      ]
-    },
-    {
-      "title": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "Why Micron\u2019s stock is sliding after earnings \u2014\u00a0and weighing down the broader AI trade",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-      "tags": [
-        "Earnings"
-      ]
-    },
-    {
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
-      "summary": "",
-      "source": "MarketWatch",
-      "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "tags": []
-    },
-    {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "tags": [
-        "Nvidia",
-        "Regulation"
-      ]
-    },
     {
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "summary": "",
@@ -1045,8 +930,93 @@
       "tags": [
         "Oil & energy"
       ]
+    },
+    {
+      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
+      "tags": []
+    },
+    {
+      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "tags": []
+    },
+    {
+      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "tags": [
+        "Rates & Fed"
+      ]
+    },
+    {
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "tags": []
+    },
+    {
+      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+      "tags": []
+    },
+    {
+      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "tags": []
+    },
+    {
+      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+      "tags": [
+        "Rates & Fed"
+      ]
+    },
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "tags": [
+        "Rates & Fed"
+      ]
+    },
+    {
+      "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "tags": []
+    },
+    {
+      "title": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
+      "tags": []
+    },
+    {
+      "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+      "tags": [
+        "Rates & Fed"
+      ]
     }
   ],
-  "updated": "18 Dec 2026, 16:29 UTC",
-  "updated_iso": "2026-12-18T16:29:41.965580+00:00"
+  "updated": "18 Dec 2026, 23:54 UTC",
+  "updated_iso": "2026-12-18T23:54:14.490275+00:00"
 }
