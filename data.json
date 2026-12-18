@@ -107,8 +107,8 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "value": "60,513.16",
-      "change": 1.25,
+      "value": "60,482.35",
+      "change": 1.2,
       "series": [
         59024.28,
         59444.21,
@@ -131,7 +131,7 @@
         58198.21,
         58033.11,
         59765.96,
-        60513.16
+        60482.35
       ],
       "dates": [
         "2026-11-18",
@@ -161,10 +161,9 @@
     {
       "name": "FTSE 100",
       "symbol": "^FTSE",
-      "value": "10,596.25",
-      "change": 0.95,
+      "value": "10,626.42",
+      "change": 0.28,
       "series": [
-        10551.2,
         10452.7,
         10346.3,
         10480.8,
@@ -185,10 +184,10 @@
         10757.7,
         10604.9,
         10496.6,
-        10596.3
+        10596.3,
+        10626.42
       ],
       "dates": [
-        "2026-11-18",
         "2026-11-19",
         "2026-11-20",
         "2026-11-23",
@@ -209,7 +208,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ]
     }
   ],
@@ -317,55 +317,6 @@
       ]
     },
     {
-      "symbol": "PLTR",
-      "price": 194.8,
-      "change": 9.46,
-      "series": [
-        156.67,
-        153.68,
-        143.49,
-        159.36,
-        161.18,
-        163.59,
-        172.17,
-        168.39,
-        180.55,
-        183.84,
-        181.77,
-        177.92,
-        177.56,
-        184.42,
-        188.41,
-        180.87,
-        179.83,
-        175.89,
-        177.96,
-        182.96
-      ],
-      "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16"
-      ]
-    },
-    {
       "symbol": "AVGO",
       "price": 389.05,
       "change": 7.87,
@@ -468,55 +419,6 @@
       ]
     },
     {
-      "symbol": "META",
-      "price": 703.8,
-      "change": 7.01,
-      "series": [
-        616.38,
-        596.22,
-        560.84,
-        597.6,
-        589.82,
-        609.89,
-        628.96,
-        633.47,
-        647.97,
-        646.3,
-        627.51,
-        625.7,
-        650.6,
-        660.62,
-        651.17,
-        649.34,
-        687.34,
-        659.14,
-        657.72,
-        677.91
-      ],
-      "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
-        "2026-11-23",
-        "2026-11-24",
-        "2026-11-25",
-        "2026-11-27",
-        "2026-11-30",
-        "2026-12-01",
-        "2026-12-02",
-        "2026-12-03",
-        "2026-12-04",
-        "2026-12-07",
-        "2026-12-08",
-        "2026-12-09",
-        "2026-12-10",
-        "2026-12-11",
-        "2026-12-14",
-        "2026-12-15",
-        "2026-12-16"
-      ]
-    },
-    {
       "symbol": "ORCL",
       "price": 120.01,
       "change": 6.75,
@@ -542,6 +444,57 @@
         108.32,
         112.42,
         120.01
+      ],
+      "dates": [
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ]
+    },
+    {
+      "symbol": "PLTR",
+      "price": 194.8,
+      "change": 6.47,
+      "series": [
+        156.67,
+        153.68,
+        143.49,
+        159.36,
+        161.18,
+        163.59,
+        172.17,
+        168.39,
+        180.55,
+        183.84,
+        181.77,
+        177.92,
+        177.56,
+        184.42,
+        188.41,
+        180.87,
+        179.83,
+        175.89,
+        177.96,
+        182.96,
+        194.8
       ],
       "dates": [
         "2026-11-18",
@@ -644,6 +597,57 @@
         422.28,
         422.29,
         439.2
+      ],
+      "dates": [
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-27",
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11",
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17"
+      ]
+    },
+    {
+      "symbol": "META",
+      "price": 703.8,
+      "change": 3.82,
+      "series": [
+        616.38,
+        596.22,
+        560.84,
+        597.6,
+        589.82,
+        609.89,
+        628.96,
+        633.47,
+        647.97,
+        646.3,
+        627.51,
+        625.7,
+        650.6,
+        660.62,
+        651.17,
+        649.34,
+        687.34,
+        659.14,
+        657.72,
+        677.91,
+        703.8
       ],
       "dates": [
         "2026-11-18",
@@ -881,7 +885,7 @@
       "tags": []
     },
     {
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "summary": "",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
@@ -924,6 +928,86 @@
   ],
   "markets": [
     {
+      "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+      "tags": []
+    },
+    {
+      "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+      "tags": []
+    },
+    {
+      "title": "Chip stocks just entered a new bull market. Here\u2019s what history says could happen next.",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+      "tags": [
+        "Nvidia"
+      ]
+    },
+    {
+      "title": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "tags": []
+    },
+    {
+      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "tags": [
+        "Regulation"
+      ]
+    },
+    {
+      "title": "Micron\u2019s days of blowout earnings forecasts may be in the past, and its stock is feeling the pressure",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "tags": [
+        "Earnings"
+      ]
+    },
+    {
+      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "tags": []
+    },
+    {
+      "title": "Why Micron\u2019s stock is dropping after earnings \u2014\u00a0and weighing down the broader AI trade",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+      "tags": [
+        "Earnings"
+      ]
+    },
+    {
+      "title": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "tags": []
+    },
+    {
+      "title": "The \u2018leading indicator of leading indicators\u2019 is flashing warning signs for profit growth next year",
+      "summary": "",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+      "tags": [
+        "Earnings"
+      ]
+    },
+    {
       "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
       "summary": "",
       "source": "CNBC",
@@ -936,89 +1020,8 @@
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
       "tags": []
-    },
-    {
-      "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "tags": [
-        "Nvidia",
-        "Regulation"
-      ]
-    },
-    {
-      "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-      "tags": [
-        "Oil & energy"
-      ]
-    },
-    {
-      "title": "China\u2019s $3 trillion succession-planning test for Beijing\u2019s \u2018common prosperity\u2019",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html",
-      "tags": []
-    },
-    {
-      "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "tags": []
-    },
-    {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "tags": [
-        "Rates & Fed"
-      ]
-    },
-    {
-      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "tags": []
-    },
-    {
-      "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-      "tags": []
-    },
-    {
-      "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "tags": []
-    },
-    {
-      "title": "DoubleLine\u2019s Gundlach warns of \u2018classic signs of credit deterioration\u2019 as Fed points to more rate hikes ahead",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
-      "tags": [
-        "Rates & Fed"
-      ]
-    },
-    {
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "tags": [
-        "Rates & Fed"
-      ]
     }
   ],
-  "updated": "18 Dec 2026, 04:27 UTC",
-  "updated_iso": "2026-12-18T04:27:46.964648+00:00"
+  "updated": "18 Dec 2026, 10:42 UTC",
+  "updated_iso": "2026-12-18T10:42:36.662244+00:00"
 }
