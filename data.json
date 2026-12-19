@@ -829,20 +829,6 @@
   ],
   "ai": [
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "tags": []
-    },
-    {
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, \u2018Who knew what and when?\u2019",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "tags": []
-    },
-    {
       "title": "Frontier labs aren\u2019t opening up AI chatbots for user safety testing",
       "summary": "",
       "source": "TechCrunch",
@@ -920,6 +906,22 @@
       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "tags": [
         "Nvidia"
+      ]
+    },
+    {
+      "title": "Mercor acknowledges customers paused projects after security incident",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "tags": []
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "tags": [
+        "Regulation"
       ]
     }
   ],
@@ -1017,6 +1019,6 @@
       "tags": []
     }
   ],
-  "updated": "19 Dec 2026, 18:59 UTC",
-  "updated_iso": "2026-12-19T18:59:02.052556+00:00"
+  "updated": "19 Dec 2026, 21:54 UTC",
+  "updated_iso": "2026-12-19T21:54:10.937027+00:00"
 }
