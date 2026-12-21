@@ -107,12 +107,9 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "value": "60,482.35",
-      "change": 1.2,
+      "value": "60,966.69",
+      "change": 0.8,
       "series": [
-        59024.28,
-        59444.21,
-        56436.65,
         58644.63,
         57011.62,
         57499.16,
@@ -131,12 +128,10 @@
         58198.21,
         58033.11,
         59765.96,
-        60482.35
+        60482.35,
+        60966.69
       ],
       "dates": [
-        "2026-11-18",
-        "2026-11-19",
-        "2026-11-20",
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
@@ -155,7 +150,8 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21"
       ]
     },
     {
@@ -829,15 +825,6 @@
   ],
   "ai": [
     {
-      "title": "Meta\u2019s Muse wants to be the voice of your app",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "tags": [
-        "Meta"
-      ]
-    },
-    {
       "title": "Lovable now lets you vibe-code native iOS and Android apps",
       "summary": "",
       "source": "TechCrunch",
@@ -922,6 +909,15 @@
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
       "tags": [
         "Anthropic"
+      ]
+    },
+    {
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "tags": [
+        "Google"
       ]
     }
   ],
@@ -1019,6 +1015,6 @@
       "tags": []
     }
   ],
-  "updated": "20 Dec 2026, 22:52 UTC",
-  "updated_iso": "2026-12-20T22:52:00.898629+00:00"
+  "updated": "21 Dec 2026, 01:41 UTC",
+  "updated_iso": "2026-12-21T01:41:23.903878+00:00"
 }
