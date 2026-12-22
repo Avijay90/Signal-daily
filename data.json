@@ -103,8 +103,8 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "value": "61,438.76",
-      "change": 2.8,
+      "value": "61,233.47",
+      "change": -0.33,
       "series": [
         58644.63,
         57011.62,
@@ -124,7 +124,9 @@
         58198.21,
         58033.11,
         59765.96,
-        60482.35
+        60482.35,
+        61438.76,
+        61233.47
       ],
       "dates": [
         "2026-11-24",
@@ -145,7 +147,9 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-21",
+        "2026-12-22"
       ]
     },
     {
@@ -174,7 +178,7 @@
         10496.6,
         10596.3,
         10684.8,
-        10753.45
+        10753.5
       ],
       "dates": [
         "2026-11-23",
@@ -891,15 +895,6 @@
   ],
   "markets": [
     {
-      "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-      "summary": "",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-      "tags": [
-        "Rates & Fed"
-      ]
-    },
-    {
       "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
       "summary": "",
       "source": "CNBC",
@@ -983,8 +978,15 @@
       "tags": [
         "Rates & Fed"
       ]
+    },
+    {
+      "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+      "summary": "",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+      "tags": []
     }
   ],
-  "updated": "21 Dec 2026, 23:43 UTC",
-  "updated_iso": "2026-12-21T23:43:02.469651+00:00"
+  "updated": "22 Dec 2026, 04:15 UTC",
+  "updated_iso": "2026-12-22T04:15:07.921289+00:00"
 }
