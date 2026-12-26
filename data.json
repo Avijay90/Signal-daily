@@ -829,15 +829,6 @@
   ],
   "ai": [
     {
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "tags": [
-        "Google"
-      ]
-    },
-    {
       "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
       "summary": "",
       "source": "TechCrunch",
@@ -926,6 +917,15 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "tags": []
+    },
+    {
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "tags": [
+        "Funding"
+      ]
     }
   ],
   "markets": [
@@ -1024,6 +1024,6 @@
       ]
     }
   ],
-  "updated": "26 Dec 2026, 18:32 UTC",
-  "updated_iso": "2026-12-26T18:32:58.522682+00:00"
+  "updated": "26 Dec 2026, 22:24 UTC",
+  "updated_iso": "2026-12-26T22:24:34.644941+00:00"
 }
