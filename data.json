@@ -829,24 +829,6 @@
   ],
   "ai": [
     {
-      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "tags": [
-        "Google"
-      ]
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "summary": "",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "tags": [
-        "OpenAI"
-      ]
-    },
-    {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis \u2014then cashing in on it",
       "summary": "",
       "source": "TechCrunch",
@@ -924,6 +906,23 @@
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "tags": [
+        "Anthropic"
+      ]
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government\u2019",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "tags": []
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "tags": [
+        "OpenAI",
         "Anthropic"
       ]
     }
@@ -1024,6 +1023,6 @@
       ]
     }
   ],
-  "updated": "27 Dec 2026, 19:21 UTC",
-  "updated_iso": "2026-12-27T19:21:29.255154+00:00"
+  "updated": "27 Dec 2026, 23:02 UTC",
+  "updated_iso": "2026-12-27T23:02:52.366390+00:00"
 }
