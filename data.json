@@ -107,8 +107,8 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "value": "60,009.59",
-      "change": -0.39,
+      "value": "59,947.27",
+      "change": -0.49,
       "series": [
         60070.75,
         60355.85,
@@ -130,7 +130,7 @@
         60196.63,
         60615.39,
         60245.04,
-        60009.59
+        59947.27
       ],
       "dates": [
         "2026-11-30",
@@ -1004,13 +1004,13 @@
       "tags": []
     },
     {
-      "title": "You don't need a receipt - your rights to return Christmas presents",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
       "summary": "",
       "source": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
       "tags": []
     }
   ],
-  "updated": "28 Dec 2026, 02:49 UTC",
-  "updated_iso": "2026-12-28T02:49:41.914620+00:00"
+  "updated": "28 Dec 2026, 10:35 UTC",
+  "updated_iso": "2026-12-28T10:35:31.007086+00:00"
 }
